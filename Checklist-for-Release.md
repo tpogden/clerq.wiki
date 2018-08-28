@@ -12,3 +12,4 @@
 ## After Release
 
 - [ ] Return `IS_RELEASED` in setup.py to False.
+- [ ] Setup a new conda env with the new package from pip. Test notebooks.
