@@ -7,7 +7,7 @@
 
 ## To Release
 
-- [ ] Add release in Github
+- [ ] Add tagged release in Github
 - [ ] Add release to pip `python setup.py register sdist upload`
 
 ## After Release
