@@ -15,9 +15,9 @@
 
 ## After Release
 
-- [ ] Return `IS_RELEASED` in setup.py to False.
 - [ ] Setup a new conda env with the new package from pip. 
 - [ ] In `notebooks-maxwellbloch`, merge `dev` into `master`
 - [ ] Tag `notebooks-maxwellbloch` with `vX.Y.Z`
 - [ ] Test all the notebooks in `notebooks-maxwellbloch` `master` branch.
 - [ ] Update `setup.py` with next planned release number, then set IS_RELEASED to False
+- [ ] Commit with message 'Start on (next version)'
