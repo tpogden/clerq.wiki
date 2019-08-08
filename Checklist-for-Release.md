@@ -11,8 +11,6 @@
 - [ ] Run `python setup.py sdist --formats=gztar,zip`, attach `dist/MaxwellBloch-X.Y.Z.tar.gz` and `.zip` to release
 - [ ] Add release to pip `python setup.py register sdist upload`
 
-![PyPI](https://img.shields.io/pypi/v/maxwellbloch)
-
 ## After Release
 
 - [ ] Setup a new conda env with the new package from pip. 
